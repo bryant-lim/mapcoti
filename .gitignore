@@ -1,0 +1,6 @@
+# Cloudflare's local cache (contains account details) and local secrets
+.wrangler/
+.dev.vars*
+.env*
+node_modules/
+.DS_Store

@@ -1,0 +1,13 @@
+name = "mapcoti"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mapcoti"
+database_id = "44bb4a9f-02cb-4570-b92f-6a0951a36736"
+
+[[d1_databases]]
+binding = "CONTENT_DB"
+database_name = "mapcoti-content"
+database_id = "fba3d259-b7b4-4efd-9471-0623b2a78a83"

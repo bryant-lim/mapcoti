@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Membership Application | MAPCOTI</title>
+<meta name="description" content="The Malaysia-Asia Pacific Chamber of Trade and Investment (MAPCOTI) is a New Establishment Chamber that aims to catalyze innovation and foster economic gro">
+<link rel="icon" href="/assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="MAPCOTI home"><img src="/assets/img/logo.png" alt="MAPCOTI"></a>
+    <button class="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span></button>
+    <nav id="nav">
+      <ul>
+        <li><a href="/about-mapcoti/">About</a></li>
+        <li class="has-sub"><button type="button" aria-expanded="false">Services</button><ul class="sub"><li><a href="/trade-investment/">Digital Transformation</a></li><li><a href="/business-support-services/">Business Support Services</a></li><li><a href="/diversified-international-network/">Diversified International Network</a></li><li><a href="/brand-building-and-marketing/">Brand Building and Marketing</a></li><li><a href="/financing-strategy/">Financing Strategy</a></li><li><a href="/halal-travel/">Halal-Compliant Travel</a></li></ul></li>
+        <li><a href="/organization-chart/">Organisation</a></li>
+        <li><a href="/gallery/">Gallery</a></li>
+        <li><a href="/news-updates/">News</a></li>
+        <li><a href="/contact/">Contact Us</a></li>
+      </ul>
+      <a class="btn" href="/register/">Membership Application</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero hero-sm" style="--bg:url('/assets/img/bg-1.jpg')">
+  <div class="wrap"><span class="kicker">Join MAPCOTI</span><h1>Membership Application</h1><p>Fields marked * are required.</p></div>
+</section><section class="block soft"><div class="wrap"><div class="formwrap"><form id="register" method="post" action="/api/register" enctype="multipart/form-data">
+<fieldset><legend>Personal Details</legend><div class="fields">
+<label><span>First Name <em>*</em></span><input name="first_name" type="text" required maxlength="200"></label>
+<label><span>Last Name <em>*</em></span><input name="last_name" type="text" required maxlength="200"></label>
+<label><span>Chinese Full Name (If Any)</span><input name="chinese_name" type="text" maxlength="200"></label>
+<label><span>NRIC / Passport No <em>*</em></span><input name="nric_passport" type="text" required maxlength="200"></label>
+<label><span>Email Address <em>*</em></span><input name="email" type="email" required maxlength="200"></label>
+<label><span>Mobile Number <em>*</em></span><input name="mobile" type="tel" required maxlength="200"></label>
+<label class="full"><span>Address</span><textarea name="address" rows="3" maxlength="500"></textarea></label>
+<label><span>District / State</span><input name="district_state" type="text" maxlength="200"></label>
+<label><span>Birth Date</span><input name="birth_date" type="date" maxlength="200"></label>
+<label><span>Place of Birth</span><input name="place_of_birth" type="text" maxlength="200"></label>
+<label><span>Position</span><input name="position" type="text" maxlength="200"></label>
+<div class="radios"><span>Gender</span><label><input type="radio" name="gender" value="Male"> Male</label><label><input type="radio" name="gender" value="Female"> Female</label></div>
+<label><span>Religion</span><select name="religion"><option value="">Select&hellip;</option><option value="ISLAM">ISLAM</option><option value="BUDDHISM">BUDDHISM</option><option value="CHRISTIAN">CHRISTIAN</option><option value="HINDU">HINDU</option><option value="OTHERS">OTHERS</option></select></label>
+<label><span>Race</span><select name="race"><option value="">Select&hellip;</option><option value="MALAY">MALAY</option><option value="CHINESE">CHINESE</option><option value="INDIAN">INDIAN</option><option value="OTHERS">OTHERS</option></select></label>
+<label><span>Occupation</span><select name="occupation"><option value="">Select&hellip;</option><option value="GOVERNMENT">GOVERNMENT</option><option value="PRIVATE">PRIVATE</option><option value="SELF-EMPLOYED">SELF-EMPLOYED</option><option value="BUSINESS">BUSINESS</option><option value="OTHER">OTHER</option></select></label>
+<label><span>Education Level</span><select name="education_level"><option value="">Select&hellip;</option><option value="PRIMARY">PRIMARY</option><option value="SECONDARY">SECONDARY</option><option value="UNIVERSITY &amp; OTHER">UNIVERSITY &amp; OTHER</option></select></label>
+<label><span>Marital Status</span><select name="marital_status"><option value="">Select&hellip;</option><option value="SINGLE">SINGLE</option><option value="MARRIED">MARRIED</option><option value="DIVORCED/WIDOWED">DIVORCED/WIDOWED</option></select></label>
+</div></fieldset>
+<fieldset><legend>Company Details</legend><div class="fields">
+<label><span>Company Name</span><input name="company_name" type="text" maxlength="200"></label>
+<label><span>Company Registration Number</span><input name="company_registration_no" type="text" maxlength="200"></label>
+<label><span>Company Registration Date</span><input name="company_registration_date" type="date" maxlength="200"></label>
+<label><span>Company Contact Number</span><input name="company_contact_number" type="tel" maxlength="200"></label>
+<label class="full"><span>Company Address</span><textarea name="company_address" rows="3" maxlength="500"></textarea></label>
+<label><span>No. of Employee</span><input name="no_of_employee" type="text" maxlength="200"></label>
+<label><span>Nature of Business</span><input name="nature_of_business" type="text" maxlength="200"></label>
+<label><span>Annual Turnover (If Known)</span><input name="annual_turnover" type="text" maxlength="200"></label>
+<label><span>Paid-Up Capital (If Known)</span><input name="paid_up_capital" type="text" maxlength="200"></label>
+<label><span>Company Email Address</span><input name="company_email_address" type="email" maxlength="200"></label>
+<label><span>Company Website</span><input name="company_website" type="text" maxlength="200" placeholder="www.example.com"></label>
+</div></fieldset>
+<fieldset><legend>Payment</legend>
+<div class="pay">
+  <div>
+    <p>Please make your membership fee payment as per the account below and attach your payment receipt as proof.</p>
+    <p><strong>Local Membership:</strong></p>
+    <ul><li>Entrance Fee: RM100.00</li><li>Individual Membership Fee: RM100.00 (yearly)</li><li>Individual Membership Fee: RM300.00 (lifetime)</li><li>Corporate Membership Fee: RM500.00 (yearly)</li><li>Corporate Membership Fee: RM1,000.00 (lifetime)</li></ul>
+    <p class="bank">Bank Account Name<br><strong>Dewan Perdagangan Dan Perlaburan Malaysia Asia Pasifik</strong><br>Bank Account Number<br><strong>3290 009 9092</strong></p>
+  </div>
+  <img src="/assets/img/mapcoti-bank-acc.png" alt="MAPCOTI bank account QR code" loading="lazy">
+</div>
+<div class="fields">
+<label class="full"><span>Membership Category <em>*</em></span><select name="membership_category" required><option value="">Select&hellip;</option><option value="INDIVIDUAL YEARLY MEMBERSHIP (RM100.00)">INDIVIDUAL YEARLY MEMBERSHIP (RM100.00)</option><option value="INDIVIDUAL LIFETIME MEMBERSHIP (RM300.00)">INDIVIDUAL LIFETIME MEMBERSHIP (RM300.00)</option><option value="CORPORATE YEARLY MEMBERSHIP (RM500.00)">CORPORATE YEARLY MEMBERSHIP (RM500.00)</option><option value="CORPORATE LIFETIME MEMBERSHIP (RM1,000.00)">CORPORATE LIFETIME MEMBERSHIP (RM1,000.00)</option></select></label>
+<label class="full"><span>Upload Payment Proof (JPG, PNG or PDF; PDF up to 1.5 MB) <em>*</em></span><input name="payment_proof" type="file" required accept="image/jpeg,image/png,application/pdf"></label>
+</div></fieldset>
+<fieldset><legend>Declaration</legend>
+<ol class="decl"><li>I hereby attest that all information indicated herein is true and correct to the best of my knowledge.</li><li>I agree to be bound by the rules &amp; regulations of MALAYSIA-ASIA PACIFIC CHAMBER OF TRADE AND INVESTMENT.</li><li>I will fully support MALAYSIA-ASIA PACIFIC CHAMBER OF TRADE AND INVESTMENT and take an active interest in the affairs of the Chamber.</li><li>I understand that my membership will be terminated automatically if I am in breach of the rules &amp; regulations of MALAYSIA-ASIA PACIFIC CHAMBER OF TRADE AND INVESTMENT.</li></ol>
+<label class="agree"><input type="checkbox" name="agree" value="1" required><span>I agree to the terms and conditions outlined in this declaration and confirm that I understand and accept them. I consent to MAPCOTI storing and using the details above to process and manage my membership. <em>*</em></span></label>
+</fieldset>
+<label class="hp" aria-hidden="true">Leave this empty<input name="website_url" tabindex="-1" autocomplete="off"></label>
+<p id="status" role="status" aria-live="polite"></p>
+<button class="btn gold" type="submit">Submit Application</button>
+<noscript><p>Please enable JavaScript to submit this form.</p></noscript>
+</form></div></div></section>
+</main>
+<footer>
+  <div class="wrap cols">
+    <div>
+      <span class="logo-chip"><img src="/assets/img/logo.png" alt="MAPCOTI" loading="lazy"></span>
+      <p>The Malaysia-Asia Pacific Chamber of Trade and Investment (MAPCOTI) is a New Establishment Chamber that aims to catalyze innovation and foster economic growth by connecting young entrepreneurs with global markets. By focusing on key areas such as health care, technology, and sustainable development, the Chamber seeks to enhance trade and investment opportunities within Malaysia and the Asia-Pacific region.</p>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <ul>
+        <li><a href="/about-mapcoti/">About MAPCOTI</a></li>
+        <li><a href="/organization-chart/">Organisation Chart</a></li>
+        <li><a href="/expected-results/">Expected Results</a></li>
+        <li><a href="/gallery/">Gallery</a></li>
+        <li><a href="/register/">Membership Application</a></li>
+        <li><a href="/declaration-of-applicant/">Declaration of Applicant</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Malaysia Office</h3>
+      <p>8-2, Jalan Temenggong 29/2, Bandar Mahkota Cheras, 43200, Kajang, Selangor, Malaysia.</p>
+      <p><a href="mailto:enquiry@mapcoti.org">enquiry@mapcoti.org</a></p>
+      <p>Mon &ndash; Fri: 9 AM to 5 PM<br>Saturday, Sunday &amp; Public Holiday: Off</p>
+    </div>
+  </div>
+  <div class="wrap legal">Copyright &copy; 2026 Malaysia-Asia Pacific Chamber of Trade &amp; Investment (MAPCOTI) &middot; PPM-026-14-11062020</div>
+</footer>
+<script src="/assets/main.js" defer></script>
+<script src="/assets/register.js" defer></script>
+</body>
+</html>
